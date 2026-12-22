@@ -1,19 +1,19 @@
 {
-    "version": "2.1.0",
+    "version": "2.2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kaufmann-dev/git-wrangler/releases/download/v2.1.0/git-wrangler_2.1.0_windows_amd64.zip",
+            "url": "https://github.com/kaufmann-dev/git-wrangler/releases/download/v2.2.0/git-wrangler_2.2.0_windows_amd64.zip",
             "bin": [
                 "git-wrangler.exe"
             ],
-            "hash": "6000c80f11bc1f990e5d588f83ee68b55097a7f7ae876ee56747ce9ee91116b1"
+            "hash": "f667cd387809b6eafcc19aa37269eef81192ce465afd40d0cb392221e7e17817"
         },
         "arm64": {
-            "url": "https://github.com/kaufmann-dev/git-wrangler/releases/download/v2.1.0/git-wrangler_2.1.0_windows_arm64.zip",
+            "url": "https://github.com/kaufmann-dev/git-wrangler/releases/download/v2.2.0/git-wrangler_2.2.0_windows_arm64.zip",
             "bin": [
                 "git-wrangler.exe"
             ],
-            "hash": "066c9ccf51cbe5f66bd00e1e8eadf05f36a697c87ba8ab7a48222cb60486a303"
+            "hash": "7512d374464bf8c011f00e3a50785935467c26b6e72449ee686931a48c4c3c4c"
         }
     },
     "homepage": "https://github.com/kaufmann-dev/git-wrangler",
